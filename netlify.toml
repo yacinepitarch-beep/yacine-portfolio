@@ -1,0 +1,5 @@
+[build]
+  command = "bun run build"
+  # The Vite client build writes the static site to dist/ (not dist/client);
+  # the server bundle goes to .netlify/functions-internal automatically.
+  publish = "dist"

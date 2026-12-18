@@ -1,177 +1,14 @@
-// All the editable text of the site lives here.
+// All the editable text of the site lives here, in Arabic (ar) and English (en).
+// Both languages share the same shape, so every section reads `content[lang]`.
 
-export const site = {
-  name: "ياسين",
-  role: "مطور ويب Full Stack",
-  // Discord user ID (numbers only). When set, the profile picture follows the Discord account.
-  discordUserId: "1317524894233137174",
-  badge: "💚 متاح للمشاريع الجديدة",
-  heroLead:
-    "أطور حلولاً رقمية متكاملة باستخدام أحدث التقنيات مثل React وNext.js وTypeScript وPython.",
-  heroSub:
-    "أركز على الأداء، الأمان، التصميم الاحترافي، وسهولة الاستخدام لبناء منتجات يمكنها النمو مع عملك.",
-  about:
-    "أبني تطبيقات ويب متكاملة باستخدام أحدث التقنيات، مع التركيز على الأداء، قابلية التوسع، وتجربة المستخدم الممتازة.",
-};
+export type Lang = "ar" | "en";
 
-export const navLinks = [
-  { href: "#about", label: "عني" },
-  { href: "#services", label: "الخدمات" },
-  { href: "#process", label: "طريقة العمل" },
-  { href: "#tech", label: "التقنيات" },
-  { href: "#contact", label: "تواصل" },
-];
+export type ProjectCategory = "web" | "apps" | "custom";
+export type ProjectTypeId = "website" | "webapp" | "store" | "dashboard" | "custom" | "other";
+export type PackageId = "starter" | "pro" | "custom";
 
-export const heroTech = [
-  "React",
-  "TypeScript",
-  "Node.js",
-  "Next.js",
-  "Python",
-  "SQL",
-  "MongoDB",
-  "PostgreSQL",
-  "Go (Golang)",
-];
-
-export const marqueeOne = [
-  "تطوير الويب",
-  "تطوير تطبيقات الويب",
-  "تطوير الواجهات",
-  "تطوير الواجهة الخلفية",
-  "تطبيقات React",
-  "تطبيقات Next.js",
-  "برمجة TypeScript",
-  "برمجة JavaScript",
-  "تطوير Node.js",
-  "قواعد البيانات",
-  "تصميم UI/UX",
-  "تصميم متجاوب",
-];
-
-export const marqueeTwo = [
-  "واجهات عصرية",
-  "REST API",
-  "تحسين الأداء",
-  "تحسين محركات البحث",
-  "أمان التطبيقات",
-  "التجارة الإلكترونية",
-  "لوحات التحكم",
-  "تطبيقات SaaS",
-  "برمجيات مخصصة",
-  "التحول الرقمي",
-  "الأتمتة",
-  "تكامل الأنظمة",
-];
-
-export const highlights = [
-  { value: "سريع", label: "تسليم في الوقت" },
-  { value: "نظيف", label: "كود منظم" },
-  { value: "متجاوب", label: "لكل الأجهزة" },
-  { value: "مستمر", label: "دعم بعد التسليم" },
-];
-
-export const services = [
-  {
-    title: "تطوير واجهات (Front-End)",
-    text: "بناء واجهات مستخدم تفاعلية وسريعة باستخدام أحدث التقنيات مثل React و Next.js لضمان تجربة مستخدم استثنائية.",
-    tags: ["React", "Next.js", "TypeScript", "JavaScript"],
-  },
-  {
-    title: "تطوير نظم خلفية (Back-End)",
-    text: "تصميم وبناء أنظمة خلفية قوية وآمنة وقابلة للتوسع لتلبية احتياجات العمل المعقدة.",
-    tags: ["Node.js", "Go", "REST API", "Authentication"],
-  },
-  {
-    title: "تصميم قواعد البيانات",
-    text: "هندسة وتصميم قواعد بيانات علائقية (SQL) وغير علائقية (NoSQL) بطرق تضمن سرعة الاسترجاع وتكامل البيانات.",
-    tags: ["MongoDB", "SQL", "Database Design", "Performance"],
-  },
-  {
-    title: "تصميم واجهات المستخدم",
-    text: "تصميم واجهات عصرية وسهلة الاستخدام تجمع بين الجمال وسهولة التفاعل مع التركيز على تجربة المستخدم.",
-    tags: ["UI Design", "UX Design", "Responsive", "Figma"],
-  },
-  {
-    title: "تحسين الأداء و SEO",
-    text: "تحسين سرعة المواقع وتوافقها مع محركات البحث لتوفير تجربة أفضل للمستخدم وتحقيق نتائج أعلى في البحث.",
-    tags: ["Core Web Vitals", "SEO", "Performance", "Accessibility"],
-  },
-  {
-    title: "الصيانة والدعم التقني",
-    text: "تقديم الدعم المستمر، إصلاح الأخطاء، تطوير الميزات الجديدة، وتأمين التطبيقات لضمان استقرارها على المدى الطويل.",
-    tags: ["Bug Fixes", "Maintenance", "Security", "Git"],
-  },
-];
-
-export const steps = [
-  {
-    title: "فهم المشروع",
-    lead: "كل مشروع يبدأ بالفهم",
-    text: "قبل كتابة أي سطر برمجي، أعمل على فهم فكرة المشروع، أهدافه، الفئة المستهدفة، والتحديات التي يحتاج إلى حلها.",
-    tags: ["تحليل المتطلبات", "تحديد الأهداف", "تخطيط المزايا"],
-  },
-  {
-    title: "التخطيط",
-    lead: "تصميم الحل المناسب",
-    text: "أحول الأفكار إلى خطة واضحة تشمل هيكل النظام، قواعد البيانات، تدفق المستخدم، واختيار التقنيات المناسبة.",
-    tags: ["هندسة النظام", "قاعدة البيانات", "اختيار التقنيات"],
-  },
-  {
-    title: "تصميم الواجهة",
-    lead: "تجربة مستخدم احترافية",
-    text: "أصمم واجهات حديثة تركز على البساطة، السرعة، وسهولة الاستخدام على جميع الأجهزة.",
-    tags: ["UI Design", "UX Design", "Prototype"],
-  },
-  {
-    title: "التطوير",
-    lead: "بناء المشروع",
-    text: "أبدأ بتطوير الواجهة الأمامية والخلفية باستخدام أحدث التقنيات مع كتابة كود منظم وسهل الصيانة.",
-    tags: ["React & Next.js", "Node.js", "REST API"],
-  },
-  {
-    title: "الاختبار",
-    lead: "الجودة أولاً",
-    text: "أختبر جميع وظائف المشروع للتأكد من خلوه من الأخطاء وتحقيق أفضل أداء وأعلى درجات الأمان قبل الإطلاق.",
-    tags: ["اختبار الوظائف", "اختبار الأداء", "مراجعة الكود"],
-  },
-  {
-    title: "تحسين الأداء",
-    lead: "السرعة تصنع الفرق",
-    text: "أعمل على تحسين سرعة الموقع وتقليل زمن التحميل وتهيئة الموقع لمحركات البحث.",
-    tags: ["Performance", "SEO", "Accessibility"],
-  },
-  {
-    title: "الإطلاق",
-    lead: "إطلاق المشروع بثقة",
-    text: "بعد التأكد من جودة المشروع، أقوم بنشره مع إعداد النطاق وربط الخدمات اللازمة ليكون جاهزاً للاستخدام.",
-    tags: ["Deployment", "Domain & SSL", "النسخ الاحتياطي"],
-  },
-  {
-    title: "الدعم المستمر",
-    lead: "التطوير لا يتوقف",
-    text: "بعد الإطلاق أستمر في تقديم الدعم، إصلاح الأخطاء، إضافة الميزات الجديدة، وتحسين الأداء.",
-    tags: ["تحديثات مستمرة", "إصلاح الأخطاء", "دعم فني"],
-  },
-];
-
-export const techStack = [
-  "React",
-  "Next.js",
-  "TypeScript",
-  "JavaScript",
-  "Node.js",
-  "Python",
-  "Go",
-  "SQL",
-  "PostgreSQL",
-  "MongoDB",
-  "Tailwind",
-  "Git",
-];
-
-export const footerBlurb =
-  "مطور ويب Full Stack، أصنع تطبيقات ومواقع حديثة سريعة وعالية الأثر.";
+// Discord user ID (numbers only). When set, the profile picture follows the Discord account.
+export const discordUserId = "1317524894233137174";
 
 // githubUrl stays null (its icon is hidden) until the real profile link is provided.
 export const contactInfo: {
@@ -193,3 +30,832 @@ export const contactInfo: {
   instagramUrl: "https://www.instagram.com/2bs.xa/",
   githubUrl: "https://github.com/yacinepitarch-beep",
 };
+
+export const heroTech = [
+  "React",
+  "TypeScript",
+  "Node.js",
+  "Next.js",
+  "Python",
+  "SQL",
+  "MongoDB",
+  "PostgreSQL",
+  "Go (Golang)",
+];
+
+export const techStack = [
+  "React",
+  "Next.js",
+  "TypeScript",
+  "JavaScript",
+  "Node.js",
+  "Python",
+  "Go",
+  "SQL",
+  "PostgreSQL",
+  "MongoDB",
+  "Tailwind",
+  "Git",
+];
+
+export const projectTech = ["React", "Next.js", "TypeScript", "Tailwind"];
+
+const ar = {
+  name: "ياسين",
+  role: "مطور ويب Full Stack",
+  nav: {
+    links: [
+      { href: "#about", label: "عني" },
+      { href: "#services", label: "الخدمات" },
+      { href: "#projects", label: "الأعمال" },
+      { href: "#process", label: "المنهجية" },
+      { href: "#packages", label: "الباقات" },
+      { href: "#faq", label: "الأسئلة" },
+      { href: "#contact", label: "تواصل" },
+    ],
+    cta: "لنتحدث 👋",
+    menu: "القائمة",
+    switchLabel: "Switch to English",
+    switchShort: "EN",
+  },
+  hero: {
+    badge: "💚 متاح للمشاريع الجديدة",
+    titleBefore: "أبني تطبيقات ويب ",
+    titleHighlight: "سريعة",
+    titleAfter: "، حديثة، وقابلة للتوسع.",
+    lead: "أطور حلولاً رقمية متكاملة باستخدام أحدث التقنيات مثل React وNext.js وTypeScript وPython.",
+    sub: "أركز على الأداء، الأمان، التصميم الاحترافي، وسهولة الاستخدام لبناء منتجات يمكنها النمو مع عملك.",
+    ctaWork: "مشاهدة الأعمال",
+    ctaContact: "تواصل معي",
+  },
+  marqueeOne: [
+    "تطوير الويب",
+    "تطوير تطبيقات الويب",
+    "تطوير الواجهات",
+    "تطوير الواجهة الخلفية",
+    "تطبيقات React",
+    "تطبيقات Next.js",
+    "برمجة TypeScript",
+    "برمجة JavaScript",
+    "تطوير Node.js",
+    "قواعد البيانات",
+    "تصميم UI/UX",
+    "تصميم متجاوب",
+  ],
+  marqueeTwo: [
+    "واجهات عصرية",
+    "REST API",
+    "تحسين الأداء",
+    "تحسين محركات البحث",
+    "أمان التطبيقات",
+    "التجارة الإلكترونية",
+    "لوحات التحكم",
+    "تطبيقات SaaS",
+    "برمجيات مخصصة",
+    "التحول الرقمي",
+    "الأتمتة",
+    "تكامل الأنظمة",
+  ],
+  about: {
+    eyebrow: "نبذة عني",
+    title: "حلول رقمية شاملة",
+    available: "متاح",
+    cta: "لنعمل معاً",
+    text: "أبني تطبيقات ويب متكاملة باستخدام أحدث التقنيات، مع التركيز على الأداء، قابلية التوسع، وتجربة المستخدم الممتازة.",
+    highlights: [
+      { value: "سريع", label: "تسليم في الوقت" },
+      { value: "نظيف", label: "كود منظم" },
+      { value: "متجاوب", label: "لكل الأجهزة" },
+      { value: "مستمر", label: "دعم بعد التسليم" },
+    ],
+    terminalCaption: "نبذة تقنية حية",
+  },
+  services: {
+    eyebrow: "الخدمات",
+    title: "خبرات تصنع الفارق",
+    items: [
+      {
+        title: "تطوير واجهات (Front-End)",
+        text: "بناء واجهات مستخدم تفاعلية وسريعة باستخدام أحدث التقنيات مثل React و Next.js لضمان تجربة مستخدم استثنائية.",
+        tags: ["React", "Next.js", "TypeScript", "JavaScript"],
+      },
+      {
+        title: "تطوير نظم خلفية (Back-End)",
+        text: "تصميم وبناء أنظمة خلفية قوية وآمنة وقابلة للتوسع لتلبية احتياجات العمل المعقدة.",
+        tags: ["Node.js", "Go", "REST API", "Authentication"],
+      },
+      {
+        title: "تصميم قواعد البيانات",
+        text: "هندسة وتصميم قواعد بيانات علائقية (SQL) وغير علائقية (NoSQL) بطرق تضمن سرعة الاسترجاع وتكامل البيانات.",
+        tags: ["MongoDB", "SQL", "Database Design", "Performance"],
+      },
+      {
+        title: "تصميم واجهات المستخدم",
+        text: "تصميم واجهات عصرية وسهلة الاستخدام تجمع بين الجمال وسهولة التفاعل مع التركيز على تجربة المستخدم.",
+        tags: ["UI Design", "UX Design", "Responsive", "Figma"],
+      },
+      {
+        title: "تحسين الأداء و SEO",
+        text: "تحسين سرعة المواقع وتوافقها مع محركات البحث لتوفير تجربة أفضل للمستخدم وتحقيق نتائج أعلى في البحث.",
+        tags: ["Core Web Vitals", "SEO", "Performance", "Accessibility"],
+      },
+      {
+        title: "الصيانة والدعم التقني",
+        text: "تقديم الدعم المستمر، إصلاح الأخطاء، تطوير الميزات الجديدة، وتأمين التطبيقات لضمان استقرارها على المدى الطويل.",
+        tags: ["Bug Fixes", "Maintenance", "Security", "Git"],
+      },
+    ],
+  },
+  projects: {
+    eyebrow: "معرض الأعمال",
+    title: "مشاريع منفّذة",
+    lead: "نماذج من مشاريع صممتها وطورتها من الفكرة حتى الإطلاق.",
+    filters: [
+      { id: "all", label: "الكل" },
+      { id: "web", label: "مواقع ويب" },
+      { id: "apps", label: "تطبيقات" },
+      { id: "custom", label: "مشاريع خاصة" },
+    ] as { id: ProjectCategory | "all"; label: string }[],
+    preview: "معاينة المشروع",
+    featuresTitle: "المميزات",
+    techTitle: "التقنيات المستخدمة",
+    overviewTitle: "نظرة عامة",
+    discuss: "اطلب مشروعاً مشابهاً",
+    empty: "لا توجد مشاريع في هذا التصنيف حالياً.",
+    items: [
+      {
+        id: "mta",
+        url: "zone-rp.server",
+        categories: ["web"] as ProjectCategory[],
+        kind: "موقع ويب",
+        title: "موقع سيرفر MTA:SA للعب الأدوار",
+        summary: "موقع رسمي لخادم عربي متكامل يجمع المجتمع والمتجر والتقديمات في مكان واحد.",
+        description:
+          "واجهة سينمائية لخادم لعب أدوار عربي على منصة MTA:SA، مصممة لتعريف اللاعبين الجدد بالسيرفر وتحويل الزوار إلى لاعبين عبر رحلة واضحة من الصفحة الرئيسية حتى الاتصال بالسيرفر.",
+        features: [
+          "تسجيل الدخول عبر Discord وربط حساب اللاعب",
+          "متجر داخلي ومعرض صور وصفحة للقوانين",
+          "نظام تقديمات ودعم فني منظم للاعبين",
+          "زر اتصال مباشر بالسيرفر وتصميم متجاوب بالكامل",
+        ],
+      },
+      {
+        id: "pustovalov",
+        url: "pustovalov.family",
+        categories: ["web", "custom"] as ProjectCategory[],
+        kind: "مشروع خاص",
+        title: "موقع عائلة Pustovalov",
+        summary: "موقع خاص لعائلة لعب أدوار مع عداد مباشر لعدد اللاعبين وقائمة خدمات.",
+        description:
+          "مشروع خاص لعائلة Pustovalov داخل سيرفر Seven RP، بهوية داكنة فاخرة تعكس قوة المجموعة، مع عرض حي لعدد اللاعبين النشطين وصفحات للخدمات والقوانين.",
+        features: [
+          "عداد مباشر لعدد اللاعبين في الفصيل",
+          "قائمة خدمات منسدلة وصفحة قوانين مستقلة",
+          "واجهة بطولية بتأثير زجاجي وخلفية ضبابية",
+          "أداء سريع ودعم كامل للجوال",
+        ],
+      },
+      {
+        id: "verlo",
+        url: "verlo.tech",
+        categories: ["apps", "custom"] as ProjectCategory[],
+        kind: "تطبيق",
+        title: "منصة وتطبيق Verlo Tech",
+        summary: "منصة مجتمع تقني مع لوحة تحكم وتطبيق يتابع فيه الأعضاء المشاريع والخدمات.",
+        description:
+          "منصة وتطبيق لمجتمع Verlo Tech يجمعان الخدمات البرمجية والمشاريع والأعضاء في تجربة واحدة، مع لوحة تحكم واضحة لمتابعة الطلبات وتحديثات المجتمع لحظة بلحظة.",
+        features: [
+          "لوحة تحكم لمتابعة الطلبات والمشاريع",
+          "ربط مع سيرفر Discord والمجتمع",
+          "تطبيق متجاوب بتجربة قريبة من التطبيقات الأصلية",
+          "نظام إشعارات وتحديثات مباشرة",
+        ],
+      },
+    ],
+  },
+  process: {
+    eyebrow: "المنهجية",
+    title: "كيف أعمل",
+    steps: [
+      {
+        title: "فهم المشروع",
+        lead: "كل مشروع يبدأ بالفهم",
+        text: "قبل كتابة أي سطر برمجي، أعمل على فهم فكرة المشروع، أهدافه، الفئة المستهدفة، والتحديات التي يحتاج إلى حلها.",
+        tags: ["تحليل المتطلبات", "تحديد الأهداف", "تخطيط المزايا"],
+      },
+      {
+        title: "التخطيط",
+        lead: "تصميم الحل المناسب",
+        text: "أحول الأفكار إلى خطة واضحة تشمل هيكل النظام، قواعد البيانات، تدفق المستخدم، واختيار التقنيات المناسبة.",
+        tags: ["هندسة النظام", "قاعدة البيانات", "اختيار التقنيات"],
+      },
+      {
+        title: "تصميم الواجهة",
+        lead: "تجربة مستخدم احترافية",
+        text: "أصمم واجهات حديثة تركز على البساطة، السرعة، وسهولة الاستخدام على جميع الأجهزة.",
+        tags: ["UI Design", "UX Design", "Prototype"],
+      },
+      {
+        title: "التطوير",
+        lead: "بناء المشروع",
+        text: "أبدأ بتطوير الواجهة الأمامية والخلفية باستخدام أحدث التقنيات مع كتابة كود منظم وسهل الصيانة.",
+        tags: ["React & Next.js", "Node.js", "REST API"],
+      },
+      {
+        title: "الاختبار",
+        lead: "الجودة أولاً",
+        text: "أختبر جميع وظائف المشروع للتأكد من خلوه من الأخطاء وتحقيق أفضل أداء وأعلى درجات الأمان قبل الإطلاق.",
+        tags: ["اختبار الوظائف", "اختبار الأداء", "مراجعة الكود"],
+      },
+      {
+        title: "تحسين الأداء",
+        lead: "السرعة تصنع الفرق",
+        text: "أعمل على تحسين سرعة الموقع وتقليل زمن التحميل وتهيئة الموقع لمحركات البحث.",
+        tags: ["Performance", "SEO", "Accessibility"],
+      },
+      {
+        title: "الإطلاق",
+        lead: "إطلاق المشروع بثقة",
+        text: "بعد التأكد من جودة المشروع، أقوم بنشره مع إعداد النطاق وربط الخدمات اللازمة ليكون جاهزاً للاستخدام.",
+        tags: ["Deployment", "Domain & SSL", "النسخ الاحتياطي"],
+      },
+      {
+        title: "الدعم المستمر",
+        lead: "التطوير لا يتوقف",
+        text: "بعد الإطلاق أستمر في تقديم الدعم، إصلاح الأخطاء، إضافة الميزات الجديدة، وتحسين الأداء.",
+        tags: ["تحديثات مستمرة", "إصلاح الأخطاء", "دعم فني"],
+      },
+    ],
+  },
+  packages: {
+    eyebrow: "باقات العمل",
+    title: "اختر ما يناسب مشروعك",
+    lead: "كل باقة قابلة للتخصيص، والسعر النهائي يُحدد بعد فهم متطلباتك بدقة.",
+    priceLabel: "السعر",
+    price: "حسب متطلبات المشروع",
+    popular: "الأكثر طلباً",
+    choose: "اختر الباقة",
+    items: [
+      {
+        id: "starter" as PackageId,
+        projectType: "website" as ProjectTypeId,
+        name: "باقة الانطلاقة",
+        tagline: "لمن يريد حضوراً رقمياً احترافياً وسريعاً.",
+        features: [
+          "موقع تعريفي أو صفحة هبوط",
+          "تصميم متجاوب مع جميع الأجهزة",
+          "تهيئة أساسية لمحركات البحث",
+          "نموذج تواصل وربط الشبكات الاجتماعية",
+          "دعم فني لمدة أسبوعين بعد التسليم",
+        ],
+      },
+      {
+        id: "pro" as PackageId,
+        projectType: "webapp" as ProjectTypeId,
+        name: "الباقة الاحترافية",
+        tagline: "تطبيق ويب متكامل جاهز للنمو والتوسع.",
+        features: [
+          "تطبيق ويب كامل بواجهة وخلفية",
+          "لوحة تحكم لإدارة المحتوى",
+          "قاعدة بيانات وتسجيل دخول للمستخدمين",
+          "تحسين متقدم للأداء و SEO",
+          "دعم فني لمدة شهر بعد التسليم",
+        ],
+      },
+      {
+        id: "custom" as PackageId,
+        projectType: "custom" as ProjectTypeId,
+        name: "باقة المشاريع الخاصة",
+        tagline: "حلول مفصّلة للأفكار الكبيرة والأنظمة المعقدة.",
+        features: [
+          "تحليل كامل للفكرة وهندسة النظام",
+          "أنظمة مخصصة وتكامل مع خدمات خارجية",
+          "منصات SaaS ولوحات تحكم متقدمة",
+          "أمان وقابلية توسع على مستوى عالٍ",
+          "دعم وصيانة مستمرة حسب الاتفاق",
+        ],
+      },
+    ],
+  },
+  tech: { eyebrow: "الأدوات واللغات", title: "التقنيات المستخدمة" },
+  faq: {
+    eyebrow: "الأسئلة الشائعة",
+    title: "إجابات سريعة",
+    items: [
+      {
+        q: "كم تستغرق مدة تنفيذ المشروع؟",
+        a: "تعتمد المدة على حجم المشروع: صفحة الهبوط أو الموقع التعريفي يستغرق عادةً من 3 إلى 7 أيام، بينما تحتاج تطبيقات الويب المتكاملة من أسبوعين إلى 6 أسابيع. أرسل لك جدولاً زمنياً واضحاً قبل البدء، مع تحديثات منتظمة خلال التنفيذ.",
+      },
+      {
+        q: "هل سيكون الموقع متوافقاً مع الجوال ومحركات البحث (SEO)؟",
+        a: "نعم، كل مشروع يُبنى بتصميم متجاوب يعمل بسلاسة على الجوال والتابلت والكمبيوتر، مع تهيئة أساسية لمحركات البحث تشمل سرعة التحميل، الوسوم الوصفية، وبنية صفحات نظيفة.",
+      },
+      {
+        q: "هل يوجد دعم فني بعد التسليم؟",
+        a: "بالتأكيد. تشمل كل باقة فترة دعم مجانية بعد التسليم لإصلاح أي خلل، ويمكن بعدها الاتفاق على صيانة مستمرة وإضافة ميزات جديدة حسب احتياجك.",
+      },
+      {
+        q: "كيف أتواصل معك ونبدأ العمل؟",
+        a: "املأ نموذج التواصل أسفل الصفحة أو راسلني مباشرة على البريد أو ديسكورد. نناقش الفكرة والمتطلبات، ثم أرسل لك عرضاً واضحاً بالمدة والتكلفة، ونبدأ فور الموافقة.",
+      },
+    ],
+  },
+  contact: {
+    eyebrow: "تواصل",
+    title: "لنعمل معاً",
+    lead: "لديك مشروع في ذهنك؟ دعنا نحوّل رؤيتك إلى واقع. املأ النموذج وسأرد عليك في أقرب وقت.",
+    name: "الاسم",
+    namePh: "اسمك الكريم",
+    email: "البريد الإلكتروني",
+    emailPh: "example@email.com",
+    discord: "يوزر ديسكورد",
+    optional: "(اختياري)",
+    discordPh: "username",
+    type: "نوع المشروع المطلوب",
+    types: [
+      { id: "website" as ProjectTypeId, label: "موقع تعريفي" },
+      { id: "webapp" as ProjectTypeId, label: "تطبيق ويب" },
+      { id: "store" as ProjectTypeId, label: "متجر إلكتروني" },
+      { id: "dashboard" as ProjectTypeId, label: "لوحة تحكم" },
+      { id: "custom" as ProjectTypeId, label: "مشروع خاص" },
+      { id: "other" as ProjectTypeId, label: "أخرى" },
+    ],
+    packageLabel: "الباقة المختارة",
+    clearPackage: "إلغاء الباقة",
+    subject: "الموضوع",
+    subjectPh: "موضوع الرسالة",
+    message: "الرسالة",
+    messagePh: "كيف يمكنني مساعدتك؟",
+    submit: "إرسال الطلب",
+    errors: {
+      name: "اكتب اسمك من فضلك.",
+      email: "اكتب بريداً إلكترونياً صحيحاً.",
+      message: "اكتب تفاصيل طلبك (10 أحرف على الأقل).",
+    },
+    summaryTitle: "ملخص طلبك جاهز ✅",
+    summaryDesc: "اختر طريقة الإرسال: افتح بريدك برسالة جاهزة، أو انسخ الملخص وأرسله لي في ديسكورد.",
+    openMail: "فتح البريد",
+    copySummary: "نسخ الملخص لديسكورد",
+    openDiscord: "فتح ديسكورد",
+    summaryHeading: "طلب مشروع جديد",
+    notSpecified: "غير محدد",
+    emailCard: "البريد الإلكتروني",
+    emailNote: "للعروض والتفاصيل الرسمية",
+    discordCard: "ديسكورد",
+    discordStatus: "متاح للرد الآن",
+    discordNote: "متاح للرد السريع على استفساراتك.",
+    discordCta: "تواصل الآن",
+    serverCard: "سيرفر Verlo Tech",
+    serverNote: "انضم لمجتمعنا التقني وتابع آخر المشاريع.",
+    serverCta: "انضم للسيرفر",
+    copy: "نسخ",
+  },
+  footer: {
+    blurb: "مطور ويب Full Stack، أصنع تطبيقات ومواقع حديثة سريعة وعالية الأثر.",
+    ready: "مستعد للبداية؟",
+    title: "لنبني شيئاً مختلفاً",
+    text: "لديك مشروع أو فكرة أو تريد أن تقول مرحباً؟ يسعدني التواصل.",
+    start: "ابدأ مشروعاً",
+    hello: "قل مرحباً",
+    navTitle: "التصفح",
+    contactTitle: "تواصل معي",
+    discord: "ديسكورد:",
+    server: "سيرفر",
+    instagram: "إنستغرام:",
+    top: "الأعلى",
+    rights: "جميع الحقوق محفوظة.",
+  },
+  dialog: {
+    title: "لنتحدث 👋",
+    desc: "اختر الطريقة الأنسب لك للتواصل معي مباشرة.",
+    copyEmail: "نسخ البريد الإلكتروني",
+    openMail: "فتح البريد",
+    sendMsg: "أرسل لي رسالة",
+    discord: "حساب ديسكورد",
+    instagram: "إنستغرام",
+  },
+  toasts: {
+    emailCopied: "تم نسخ البريد الإلكتروني!",
+    discordCopied: "تم نسخ يوزر ديسكورد!",
+    summaryCopied: "تم نسخ الملخص، الصقه في ديسكورد.",
+    copyFailed: "تعذّر النسخ، انسخ يدوياً.",
+  },
+  aria: {
+    quickContact: "تواصل سريع",
+    discord: "ديسكورد",
+    instagram: "إنستغرام",
+    email: "البريد الإلكتروني",
+    close: "إغلاق",
+  },
+};
+
+export type Content = typeof ar;
+
+const en: Content = {
+  name: "Yacine",
+  role: "Full Stack Web Developer",
+  nav: {
+    links: [
+      { href: "#about", label: "About" },
+      { href: "#services", label: "Services" },
+      { href: "#projects", label: "Work" },
+      { href: "#process", label: "Process" },
+      { href: "#packages", label: "Packages" },
+      { href: "#faq", label: "FAQ" },
+      { href: "#contact", label: "Contact" },
+    ],
+    cta: "Let's talk 👋",
+    menu: "Menu",
+    switchLabel: "التبديل إلى العربية",
+    switchShort: "AR",
+  },
+  hero: {
+    badge: "💚 Available for new projects",
+    titleBefore: "I build ",
+    titleHighlight: "fast",
+    titleAfter: ", modern and scalable web apps.",
+    lead: "I craft complete digital products with modern technologies like React, Next.js, TypeScript and Python.",
+    sub: "Focused on performance, security, polished design and usability — building products that grow with your business.",
+    ctaWork: "View my work",
+    ctaContact: "Contact me",
+  },
+  marqueeOne: [
+    "Web Development",
+    "Web Applications",
+    "Front-End",
+    "Back-End",
+    "React Apps",
+    "Next.js Apps",
+    "TypeScript",
+    "JavaScript",
+    "Node.js",
+    "Databases",
+    "UI/UX Design",
+    "Responsive Design",
+  ],
+  marqueeTwo: [
+    "Modern Interfaces",
+    "REST API",
+    "Performance",
+    "SEO",
+    "App Security",
+    "E-commerce",
+    "Dashboards",
+    "SaaS Products",
+    "Custom Software",
+    "Digital Transformation",
+    "Automation",
+    "System Integration",
+  ],
+  about: {
+    eyebrow: "About me",
+    title: "End-to-end digital solutions",
+    available: "Available",
+    cta: "Let's work together",
+    text: "I build complete web applications with modern technologies, focused on performance, scalability and a great user experience.",
+    highlights: [
+      { value: "Fast", label: "On-time delivery" },
+      { value: "Clean", label: "Organized code" },
+      { value: "Responsive", label: "Every device" },
+      { value: "Ongoing", label: "Post-launch support" },
+    ],
+    terminalCaption: "Live tech profile",
+  },
+  services: {
+    eyebrow: "Services",
+    title: "Expertise that makes a difference",
+    items: [
+      {
+        title: "Front-End Development",
+        text: "Fast, interactive user interfaces built with React and Next.js for an exceptional user experience.",
+        tags: ["React", "Next.js", "TypeScript", "JavaScript"],
+      },
+      {
+        title: "Back-End Systems",
+        text: "Robust, secure and scalable back-end systems designed for complex business needs.",
+        tags: ["Node.js", "Go", "REST API", "Authentication"],
+      },
+      {
+        title: "Database Design",
+        text: "Relational (SQL) and non-relational (NoSQL) databases engineered for fast queries and data integrity.",
+        tags: ["MongoDB", "SQL", "Database Design", "Performance"],
+      },
+      {
+        title: "UI Design",
+        text: "Modern, easy-to-use interfaces that balance beauty and usability, with the user experience at the center.",
+        tags: ["UI Design", "UX Design", "Responsive", "Figma"],
+      },
+      {
+        title: "Performance & SEO",
+        text: "Faster sites that rank better in search engines, for a better experience and stronger results.",
+        tags: ["Core Web Vitals", "SEO", "Performance", "Accessibility"],
+      },
+      {
+        title: "Maintenance & Support",
+        text: "Ongoing support, bug fixes, new features and security hardening to keep your app stable long-term.",
+        tags: ["Bug Fixes", "Maintenance", "Security", "Git"],
+      },
+    ],
+  },
+  projects: {
+    eyebrow: "Portfolio",
+    title: "Selected work",
+    lead: "A few projects I designed and built from idea to launch.",
+    filters: [
+      { id: "all", label: "All" },
+      { id: "web", label: "Websites" },
+      { id: "apps", label: "Apps" },
+      { id: "custom", label: "Private projects" },
+    ],
+    preview: "Preview project",
+    featuresTitle: "Features",
+    techTitle: "Tech stack",
+    overviewTitle: "Overview",
+    discuss: "Request a similar project",
+    empty: "No projects in this category yet.",
+    items: [
+      {
+        id: "mta",
+        url: "zone-rp.server",
+        categories: ["web"],
+        kind: "Website",
+        title: "MTA:SA Roleplay Server Website",
+        summary: "Official website for an Arabic roleplay server bringing community, store and applications together.",
+        description:
+          "A cinematic front page for an Arabic MTA:SA roleplay server, designed to introduce new players and turn visitors into players through a clear journey from the home page to joining the server.",
+        features: [
+          "Discord login linked to the player account",
+          "In-game store, gallery and rules pages",
+          "Structured applications and support system",
+          "One-click server connect, fully responsive",
+        ],
+      },
+      {
+        id: "pustovalov",
+        url: "pustovalov.family",
+        categories: ["web", "custom"],
+        kind: "Private project",
+        title: "Pustovalov Family Website",
+        summary: "A private site for a roleplay family with a live player counter and services menu.",
+        description:
+          "A private project for the Pustovalov family on the Seven RP server, with a premium dark identity that reflects the group's strength, a live count of active players and dedicated services and rules pages.",
+        features: [
+          "Live counter of players in the faction",
+          "Services dropdown and standalone rules page",
+          "Hero section with glass effect over a blurred backdrop",
+          "Fast and fully mobile-friendly",
+        ],
+      },
+      {
+        id: "verlo",
+        url: "verlo.tech",
+        categories: ["apps", "custom"],
+        kind: "App",
+        title: "Verlo Tech Platform & App",
+        summary: "A tech community platform with a dashboard and app for following projects and services.",
+        description:
+          "A platform and app for the Verlo Tech community that bring development services, projects and members into one experience, with a clear dashboard for tracking requests and community updates in real time.",
+        features: [
+          "Dashboard for tracking requests and projects",
+          "Connected to the Discord server and community",
+          "Responsive app with a native-like feel",
+          "Live notifications and updates",
+        ],
+      },
+    ],
+  },
+  process: {
+    eyebrow: "Process",
+    title: "How I work",
+    steps: [
+      {
+        title: "Discovery",
+        lead: "Every project starts with understanding",
+        text: "Before writing a single line of code, I learn the idea, its goals, the target audience and the challenges it needs to solve.",
+        tags: ["Requirements", "Goals", "Feature planning"],
+      },
+      {
+        title: "Planning",
+        lead: "Designing the right solution",
+        text: "I turn ideas into a clear plan covering system architecture, databases, user flow and the right tech choices.",
+        tags: ["Architecture", "Database", "Tech choices"],
+      },
+      {
+        title: "Interface design",
+        lead: "A professional user experience",
+        text: "I design modern interfaces focused on simplicity, speed and ease of use on every device.",
+        tags: ["UI Design", "UX Design", "Prototype"],
+      },
+      {
+        title: "Development",
+        lead: "Building the product",
+        text: "I build the front end and back end with modern technologies, writing organized, maintainable code.",
+        tags: ["React & Next.js", "Node.js", "REST API"],
+      },
+      {
+        title: "Testing",
+        lead: "Quality first",
+        text: "I test every feature to make sure the project is bug-free, fast and secure before launch.",
+        tags: ["Functional tests", "Performance tests", "Code review"],
+      },
+      {
+        title: "Optimization",
+        lead: "Speed makes the difference",
+        text: "I improve site speed, reduce load times and prepare the site for search engines.",
+        tags: ["Performance", "SEO", "Accessibility"],
+      },
+      {
+        title: "Launch",
+        lead: "Launching with confidence",
+        text: "Once quality is confirmed, I deploy the project, set up the domain and connect the services it needs.",
+        tags: ["Deployment", "Domain & SSL", "Backups"],
+      },
+      {
+        title: "Ongoing support",
+        lead: "Development never stops",
+        text: "After launch I keep supporting the project: fixing bugs, adding features and improving performance.",
+        tags: ["Updates", "Bug fixes", "Support"],
+      },
+    ],
+  },
+  packages: {
+    eyebrow: "Packages",
+    title: "Pick what fits your project",
+    lead: "Every package can be tailored, and the final price is set once I understand your requirements.",
+    priceLabel: "Price",
+    price: "Based on project requirements",
+    popular: "Most popular",
+    choose: "Choose package",
+    items: [
+      {
+        id: "starter",
+        projectType: "website",
+        name: "Starter",
+        tagline: "For a fast, professional online presence.",
+        features: [
+          "Business website or landing page",
+          "Responsive on every device",
+          "Essential SEO setup",
+          "Contact form and social links",
+          "Two weeks of support after delivery",
+        ],
+      },
+      {
+        id: "pro",
+        projectType: "webapp",
+        name: "Professional",
+        tagline: "A complete web app, ready to grow.",
+        features: [
+          "Full web app, front end and back end",
+          "Admin dashboard for content",
+          "Database and user login",
+          "Advanced performance and SEO",
+          "One month of support after delivery",
+        ],
+      },
+      {
+        id: "custom",
+        projectType: "custom",
+        name: "Custom Projects",
+        tagline: "Tailored solutions for big ideas and complex systems.",
+        features: [
+          "Full idea analysis and system architecture",
+          "Custom systems and third-party integrations",
+          "SaaS platforms and advanced dashboards",
+          "High-grade security and scalability",
+          "Ongoing support and maintenance by agreement",
+        ],
+      },
+    ],
+  },
+  tech: { eyebrow: "Tools & languages", title: "Tech stack" },
+  faq: {
+    eyebrow: "FAQ",
+    title: "Quick answers",
+    items: [
+      {
+        q: "How long does a project take?",
+        a: "It depends on the scope: a landing page or business site usually takes 3 to 7 days, while a complete web app takes 2 to 6 weeks. You get a clear timeline before we start and regular updates along the way.",
+      },
+      {
+        q: "Will the site be mobile-friendly and SEO-ready?",
+        a: "Yes. Every project is built responsive, so it works smoothly on phones, tablets and desktops, with essential SEO setup including fast loading, meta tags and a clean page structure.",
+      },
+      {
+        q: "Do you offer support after delivery?",
+        a: "Absolutely. Every package includes a free support period after delivery to fix any issue, and we can then agree on ongoing maintenance and new features as you need them.",
+      },
+      {
+        q: "How do we get in touch and start?",
+        a: "Fill in the contact form below or message me directly by email or on Discord. We discuss the idea and requirements, I send you a clear proposal with timeline and cost, and we start as soon as you approve.",
+      },
+    ],
+  },
+  contact: {
+    eyebrow: "Contact",
+    title: "Let's work together",
+    lead: "Have a project in mind? Let's turn your vision into reality. Fill in the form and I'll get back to you soon.",
+    name: "Name",
+    namePh: "Your name",
+    email: "Email",
+    emailPh: "example@email.com",
+    discord: "Discord username",
+    optional: "(optional)",
+    discordPh: "username",
+    type: "Project type",
+    types: [
+      { id: "website", label: "Business site" },
+      { id: "webapp", label: "Web app" },
+      { id: "store", label: "Online store" },
+      { id: "dashboard", label: "Dashboard" },
+      { id: "custom", label: "Custom project" },
+      { id: "other", label: "Other" },
+    ],
+    packageLabel: "Selected package",
+    clearPackage: "Clear package",
+    subject: "Subject",
+    subjectPh: "Message subject",
+    message: "Message",
+    messagePh: "How can I help you?",
+    submit: "Send request",
+    errors: {
+      name: "Please enter your name.",
+      email: "Please enter a valid email.",
+      message: "Please describe your request (at least 10 characters).",
+    },
+    summaryTitle: "Your request summary is ready ✅",
+    summaryDesc: "Choose how to send it: open your email with a ready message, or copy the summary and send it to me on Discord.",
+    openMail: "Open email",
+    copySummary: "Copy summary for Discord",
+    openDiscord: "Open Discord",
+    summaryHeading: "New project request",
+    notSpecified: "Not specified",
+    emailCard: "Email",
+    emailNote: "For proposals and formal details",
+    discordCard: "Discord",
+    discordStatus: "Available to reply now",
+    discordNote: "Quick replies to your questions.",
+    discordCta: "Message now",
+    serverCard: "Verlo Tech server",
+    serverNote: "Join our tech community and follow the latest projects.",
+    serverCta: "Join the server",
+    copy: "Copy",
+  },
+  footer: {
+    blurb: "Full Stack web developer crafting fast, modern, high-impact websites and apps.",
+    ready: "Ready to start?",
+    title: "Let's build something different",
+    text: "Have a project, an idea, or just want to say hi? I'd love to hear from you.",
+    start: "Start a project",
+    hello: "Say hello",
+    navTitle: "Navigate",
+    contactTitle: "Get in touch",
+    discord: "Discord:",
+    server: "Server",
+    instagram: "Instagram:",
+    top: "Top",
+    rights: "All rights reserved.",
+  },
+  dialog: {
+    title: "Let's talk 👋",
+    desc: "Pick the easiest way to reach me directly.",
+    copyEmail: "Copy email",
+    openMail: "Open email",
+    sendMsg: "Send me a message",
+    discord: "Discord account",
+    instagram: "Instagram",
+  },
+  toasts: {
+    emailCopied: "Email copied!",
+    discordCopied: "Discord username copied!",
+    summaryCopied: "Summary copied — paste it on Discord.",
+    copyFailed: "Couldn't copy, please copy it manually.",
+  },
+  aria: {
+    quickContact: "Quick contact",
+    discord: "Discord",
+    instagram: "Instagram",
+    email: "Email",
+    close: "Close",
+  },
+};
+
+export const content: Record<Lang, Content> = { ar, en };
+
+// Arabic exports used by the current home page.
+export const site = {
+  name: ar.name,
+  role: ar.role,
+  discordUserId,
+  badge: ar.hero.badge,
+  heroLead: ar.hero.lead,
+  heroSub: ar.hero.sub,
+  about: ar.about.text,
+};
+export const navLinks = ar.nav.links;
+export const marqueeOne = ar.marqueeOne;
+export const marqueeTwo = ar.marqueeTwo;
+export const highlights = ar.about.highlights;
+export const services = ar.services.items;
+export const steps = ar.process.steps;
+export const footerBlurb = ar.footer.blurb;
